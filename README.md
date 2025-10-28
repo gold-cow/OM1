@@ -71,8 +71,10 @@ OM1 assumes that robot hardware provides a high-level SDK that accepts elemental
 
 ```python
 ...
+# Assuming that the robot hardware provides a high-level SDK that accepts basic movement and action commands.
 elif output_interface.action == "shake paw":
     if self.sport_client:
+        # When the 'shake paw' action is triggered, it sends a 'Hello' message through sport_client.
         self.sport_client.Hello()
 ...
 ```
